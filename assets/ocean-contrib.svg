@@ -386,6 +386,7 @@
       <rect x="799" y="164" width="12" height="12" rx="3"/>
       <rect x="814" y="164" width="12" height="12" rx="3"/>
       <rect x="829" y="164" width="12" height="12" rx="3"/>
+      <rect x="844" y="164" width="12" height="12" rx="3"/>
     </clipPath>
     <path id="spark" d="M0 -5 L1.2 -1.2 L5 0 L1.2 1.2 L0 5 L-1.2 1.2 L-5 0 L-1.2 -1.2 Z"/>
     <style>
@@ -407,7 +408,7 @@
   </defs>
   <g clip-path="url(#frame)">
   <rect width="900" height="280" fill="url(#bg)"/>
-  <text class="t" x="24" y="38" font-size="17" font-weight="700" fill="#ffffff">273 <tspan font-weight="400" fill="#d4ebf6">contributions in the last year</tspan></text>
+  <text class="t" x="24" y="38" font-size="17" font-weight="700" fill="#ffffff">284 <tspan font-weight="400" fill="#d4ebf6">contributions in the last year</tspan></text>
   <text class="t" x="876" y="38" text-anchor="end" font-size="13" fill="#7ec8e3" letter-spacing="2">朝凪 · TIDE CHART</text>
   <text class="t" x="64" y="64" font-size="11" fill="#8aa9bf">Dec</text>
   <text class="t" x="124" y="64" font-size="11" fill="#8aa9bf">Jan</text>
@@ -440,7 +441,7 @@
   <rect class="c" style="animation-delay:0.234s" x="259" y="74" width="12" height="12" rx="3" fill="#13263a"/>
   <rect class="c" style="animation-delay:0.252s" x="274" y="74" width="12" height="12" rx="3" fill="#13263a"/>
   <rect class="c" style="animation-delay:0.270s" x="289" y="74" width="12" height="12" rx="3" fill="#13263a"/>
-  <rect class="c" style="animation-delay:0.288s" x="304" y="74" width="12" height="12" rx="3" fill="#bfeefe"/>
+  <rect class="c" style="animation-delay:0.288s" x="304" y="74" width="12" height="12" rx="3" fill="#5fb4d9"/>
   <rect class="c" style="animation-delay:0.306s" x="319" y="74" width="12" height="12" rx="3" fill="#1f4e74"/>
   <rect class="c" style="animation-delay:0.324s" x="334" y="74" width="12" height="12" rx="3" fill="#13263a"/>
   <rect class="c" style="animation-delay:0.342s" x="349" y="74" width="12" height="12" rx="3" fill="#13263a"/>
@@ -571,7 +572,7 @@
   <rect class="c" style="animation-delay:0.704s" x="634" y="104" width="12" height="12" rx="3" fill="#13263a"/>
   <rect class="c" style="animation-delay:0.722s" x="649" y="104" width="12" height="12" rx="3" fill="#13263a"/>
   <rect class="c" style="animation-delay:0.740s" x="664" y="104" width="12" height="12" rx="3" fill="#13263a"/>
-  <rect class="c" style="animation-delay:0.758s" x="679" y="104" width="12" height="12" rx="3" fill="#bfeefe"/>
+  <rect class="c" style="animation-delay:0.758s" x="679" y="104" width="12" height="12" rx="3" fill="#5fb4d9"/>
   <rect class="c" style="animation-delay:0.776s" x="694" y="104" width="12" height="12" rx="3" fill="#1f4e74"/>
   <rect class="c" style="animation-delay:0.794s" x="709" y="104" width="12" height="12" rx="3" fill="#5fb4d9"/>
   <rect class="c" style="animation-delay:0.812s" x="724" y="104" width="12" height="12" rx="3" fill="#1f4e74"/>
@@ -600,9 +601,9 @@
   <rect class="c" style="animation-delay:0.282s" x="274" y="119" width="12" height="12" rx="3" fill="#13263a"/>
   <rect class="c" style="animation-delay:0.300s" x="289" y="119" width="12" height="12" rx="3" fill="#1f4e74"/>
   <rect class="c" style="animation-delay:0.318s" x="304" y="119" width="12" height="12" rx="3" fill="#2f7fae"/>
-  <rect class="c" style="animation-delay:0.336s" x="319" y="119" width="12" height="12" rx="3" fill="#bfeefe"/>
+  <rect class="c" style="animation-delay:0.336s" x="319" y="119" width="12" height="12" rx="3" fill="#5fb4d9"/>
   <rect class="c" style="animation-delay:0.354s" x="334" y="119" width="12" height="12" rx="3" fill="#13263a"/>
-  <rect class="c" style="animation-delay:0.372s" x="349" y="119" width="12" height="12" rx="3" fill="#bfeefe"/>
+  <rect class="c" style="animation-delay:0.372s" x="349" y="119" width="12" height="12" rx="3" fill="#5fb4d9"/>
   <rect class="c" style="animation-delay:0.390s" x="364" y="119" width="12" height="12" rx="3" fill="#2f7fae"/>
   <rect class="c" style="animation-delay:0.408s" x="379" y="119" width="12" height="12" rx="3" fill="#13263a"/>
   <rect class="c" style="animation-delay:0.426s" x="394" y="119" width="12" height="12" rx="3" fill="#13263a"/>
@@ -647,7 +648,7 @@
   <rect class="c" style="animation-delay:0.184s" x="184" y="134" width="12" height="12" rx="3" fill="#13263a"/>
   <rect class="c" style="animation-delay:0.202s" x="199" y="134" width="12" height="12" rx="3" fill="#13263a"/>
   <rect class="c" style="animation-delay:0.220s" x="214" y="134" width="12" height="12" rx="3" fill="#13263a"/>
-  <rect class="c" style="animation-delay:0.238s" x="229" y="134" width="12" height="12" rx="3" fill="#5fb4d9"/>
+  <rect class="c" style="animation-delay:0.238s" x="229" y="134" width="12" height="12" rx="3" fill="#2f7fae"/>
   <rect class="c" style="animation-delay:0.256s" x="244" y="134" width="12" height="12" rx="3" fill="#2f7fae"/>
   <rect class="c" style="animation-delay:0.274s" x="259" y="134" width="12" height="12" rx="3" fill="#1f4e74"/>
   <rect class="c" style="animation-delay:0.292s" x="274" y="134" width="12" height="12" rx="3" fill="#1f4e74"/>
@@ -737,17 +738,17 @@
   <rect class="c" style="animation-delay:0.860s" x="739" y="149" width="12" height="12" rx="3" fill="#13263a"/>
   <rect class="c" style="animation-delay:0.878s" x="754" y="149" width="12" height="12" rx="3" fill="#13263a"/>
   <rect class="c" style="animation-delay:0.896s" x="769" y="149" width="12" height="12" rx="3" fill="#1f4e74"/>
-  <rect class="c" style="animation-delay:0.914s" x="784" y="149" width="12" height="12" rx="3" fill="#bfeefe"/>
+  <rect class="c" style="animation-delay:0.914s" x="784" y="149" width="12" height="12" rx="3" fill="#5fb4d9"/>
   <rect class="c" style="animation-delay:0.932s" x="799" y="149" width="12" height="12" rx="3" fill="#13263a"/>
   <rect class="c" style="animation-delay:0.950s" x="814" y="149" width="12" height="12" rx="3" fill="#13263a"/>
   <rect class="c" style="animation-delay:0.968s" x="829" y="149" width="12" height="12" rx="3" fill="#2f7fae"/>
-  <rect class="c" style="animation-delay:0.986s" x="844" y="149" width="12" height="12" rx="3" fill="#1f4e74"/>
+  <rect class="c" style="animation-delay:0.986s" x="844" y="149" width="12" height="12" rx="3" fill="#2f7fae"/>
   <rect class="c" style="animation-delay:0.060s" x="64" y="164" width="12" height="12" rx="3" fill="#13263a"/>
   <rect class="c" style="animation-delay:0.078s" x="79" y="164" width="12" height="12" rx="3" fill="#1f4e74"/>
   <rect class="c" style="animation-delay:0.096s" x="94" y="164" width="12" height="12" rx="3" fill="#13263a"/>
   <rect class="c" style="animation-delay:0.114s" x="109" y="164" width="12" height="12" rx="3" fill="#13263a"/>
   <rect class="c" style="animation-delay:0.132s" x="124" y="164" width="12" height="12" rx="3" fill="#13263a"/>
-  <rect class="c" style="animation-delay:0.150s" x="139" y="164" width="12" height="12" rx="3" fill="#5fb4d9"/>
+  <rect class="c" style="animation-delay:0.150s" x="139" y="164" width="12" height="12" rx="3" fill="#2f7fae"/>
   <rect class="c" style="animation-delay:0.168s" x="154" y="164" width="12" height="12" rx="3" fill="#13263a"/>
   <rect class="c" style="animation-delay:0.186s" x="169" y="164" width="12" height="12" rx="3" fill="#13263a"/>
   <rect class="c" style="animation-delay:0.204s" x="184" y="164" width="12" height="12" rx="3" fill="#13263a"/>
@@ -794,6 +795,7 @@
   <rect class="c" style="animation-delay:0.942s" x="799" y="164" width="12" height="12" rx="3" fill="#13263a"/>
   <rect class="c" style="animation-delay:0.960s" x="814" y="164" width="12" height="12" rx="3" fill="#13263a"/>
   <rect class="c" style="animation-delay:0.978s" x="829" y="164" width="12" height="12" rx="3" fill="#bfeefe"/>
+  <rect class="c" style="animation-delay:0.996s" x="844" y="164" width="12" height="12" rx="3" fill="#13263a"/>
   <g clip-path="url(#cells)"><rect class="shine" x="-156" y="74" width="200" height="102" fill="url(#shine)"/></g>
   <use class="tw" href="#spark" x="310.0" y="80.0" fill="#ffffff" style="animation-delay:0.00s"/>
   <use class="tw" href="#spark" x="685.0" y="110.0" fill="#ffffff" style="animation-delay:0.37s"/>
@@ -801,13 +803,11 @@
   <use class="tw" href="#spark" x="820.0" y="110.0" fill="#ffffff" style="animation-delay:1.11s"/>
   <use class="tw" href="#spark" x="325.0" y="125.0" fill="#ffffff" style="animation-delay:1.48s"/>
   <use class="tw" href="#spark" x="355.0" y="125.0" fill="#ffffff" style="animation-delay:1.85s"/>
-  <use class="tw" href="#spark" x="235.0" y="140.0" fill="#ffffff" style="animation-delay:2.22s"/>
-  <use class="tw" href="#spark" x="835.0" y="140.0" fill="#ffffff" style="animation-delay:2.59s"/>
-  <use class="tw" href="#spark" x="445.0" y="155.0" fill="#ffffff" style="animation-delay:0.36s"/>
-  <use class="tw" href="#spark" x="790.0" y="155.0" fill="#ffffff" style="animation-delay:0.73s"/>
-  <use class="tw" href="#spark" x="145.0" y="170.0" fill="#ffffff" style="animation-delay:1.10s"/>
-  <use class="tw" href="#spark" x="790.0" y="170.0" fill="#ffffff" style="animation-delay:1.47s"/>
-  <use class="tw" href="#spark" x="835.0" y="170.0" fill="#ffffff" style="animation-delay:1.84s"/>
+  <use class="tw" href="#spark" x="835.0" y="140.0" fill="#ffffff" style="animation-delay:2.22s"/>
+  <use class="tw" href="#spark" x="445.0" y="155.0" fill="#ffffff" style="animation-delay:2.59s"/>
+  <use class="tw" href="#spark" x="790.0" y="155.0" fill="#ffffff" style="animation-delay:0.36s"/>
+  <use class="tw" href="#spark" x="790.0" y="170.0" fill="#ffffff" style="animation-delay:0.73s"/>
+  <use class="tw" href="#spark" x="835.0" y="170.0" fill="#ffffff" style="animation-delay:1.10s"/>
   <text class="t" x="743" y="212" text-anchor="end" font-size="11" fill="#8aa9bf">Less</text>
   <rect x="751" y="202" width="12" height="12" rx="3" fill="#13263a"/>
   <rect x="766" y="202" width="12" height="12" rx="3" fill="#1f4e74"/>
@@ -815,7 +815,7 @@
   <rect x="796" y="202" width="12" height="12" rx="3" fill="#5fb4d9"/>
   <rect x="811" y="202" width="12" height="12" rx="3" fill="#bfeefe"/>
   <text class="t" x="832" y="212" font-size="11" fill="#8aa9bf">More</text>
-  <text class="t" x="64" y="212" font-size="11" fill="#8aa9bf" fill-opacity="0.75">updated 2026-12-04</text>
+  <text class="t" x="64" y="212" font-size="11" fill="#8aa9bf" fill-opacity="0.75">updated 2026-12-05</text>
   <g class="w1" opacity="0.5"><path fill="#7ec8e3" d="M0 246 Q50 238 100 246 T200 246 T300 246 T400 246 T500 246 T600 246 T700 246 T800 246 T900 246 T1000 246 T1100 246 T1200 246 V280 H0 Z"/></g>
   <g class="boat"><g transform="translate(0 244)"><g class="bob">
     <path d="M-16 0 L16 0 L11 7 L-11 7 Z" fill="#f4a68c"/>
